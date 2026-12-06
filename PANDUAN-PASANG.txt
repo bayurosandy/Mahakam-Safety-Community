@@ -1,0 +1,122 @@
+PANDUAN MEMASANG WEBSITE MAHAKAM SAFETY COMMUNITY
+==================================================
+
+A. APA YANG ADA DI DALAM ZIP
+----------------------------
+index.html       Halaman utama website MSC.
+style.css        Desain, warna, tata letak, dan tampilan HP.
+app.js           Konten contoh, menu, formulir demo, grafik statistik.
+admin.html       Halaman dashboard administrator demo.
+admin.js         Fungsi dashboard demo.
+assets/          Logo resmi MSC.
+README.md        Dokumentasi teknis.
+
+B. CARA PALING MUDAH MEMASANG KE GITHUB PAGES
+---------------------------------------------
+1. Download file ZIP ini ke komputer.
+2. Klik kanan ZIP > Extract All / Ekstrak Semua.
+3. Buka https://github.com dan login.
+4. Klik tanda + di kanan atas > New repository.
+5. Isi Repository name: mahakam-safety-community
+6. Pilih Public (agar GitHub Pages gratis dapat digunakan dengan mudah).
+7. Klik Create repository.
+8. Di halaman repository, pilih Add file > Upload files.
+9. Buka folder hasil ekstrak. Masuk ke folder "mahakam-safety-community".
+10. Pilih SEMUA ISI di dalam folder itu: index.html, style.css, app.js,
+    admin.html, admin.js, README.md, dan folder assets.
+    Jangan upload ZIP-nya saja. Jangan upload folder pembungkusnya saja.
+11. Seret semua file dan folder tersebut ke area upload GitHub.
+12. Tunggu upload selesai, isi commit message misalnya "Upload website MSC",
+    lalu klik Commit changes.
+13. Di repository, buka Settings.
+14. Pilih Pages pada menu sebelah kiri.
+15. Di bagian Build and deployment:
+    - Source: Deploy from a branch
+    - Branch: main
+    - Folder: / (root)
+16. Klik Save.
+17. Tunggu 1-5 menit. Muat ulang halaman Settings > Pages.
+18. Klik alamat website yang diberikan GitHub.
+
+Alamat biasanya:
+https://USERNAME.github.io/mahakam-safety-community/
+
+Ganti USERNAME dengan username GitHub milik pengelola.
+
+C. CARA MEMBUKA DASHBOARD ADMIN
+-------------------------------
+Setelah website terbit, dashboard berada di:
+https://USERNAME.github.io/mahakam-safety-community/admin.html
+
+Kata sandi DEMO saat ini: MSC-demo-2026
+
+PENTING: Ini hanya dashboard demonstrasi. Kata sandi bisa dilihat dari kode
+JavaScript dan konten disimpan di localStorage browser. Jangan gunakan untuk
+data anggota asli, data pribadi, atau pengelolaan resmi sebelum dipasang
+backend/database dan autentikasi aman.
+
+D. MENU YANG SUDAH ADA
+----------------------
+- Beranda dan profil komunitas.
+- Filosofi logo MSC.
+- Edukasi K3.
+- Tulisan.
+- Daftar anggota / direktori anggota.
+- Profil komunitas dalam angka: statistik industri dan jenjang jabatan.
+- Lesson Learned.
+- Dokumentasi kegiatan.
+- Galeri penghargaan.
+- Download materi K3.
+- Formulir pendaftaran demo.
+- Dashboard administrator demo.
+
+E. STATISTIK PENDATAAN YANG SUDAH DIPASANG
+-----------------------------------------
+File pendataan yang diterima berisi 84 respons.
+Statistik industri memakai 69 respons yang menyebut sektor pekerjaan.
+15 respons "Pencari Kerja" tidak dimasukkan ke penyebut statistik industri.
+Statistik jabatan memakai 60 respons yang dapat diklasifikasikan.
+24 respons jabatan kosong atau tanda strip dikecualikan.
+
+Industri:
+- Oil and Gas: 20 (29,0%)
+- Pertambangan: 17 (24,6%)
+- Galangan Kapal: 7 (10,1%)
+- Konstruksi: 6 (8,7%)
+- Lainnya: 19 (27,5%)
+
+Jabatan:
+- Officer: 48 (80,0%)
+- Manager: 6 (10,0%)
+- SPV: 5 (8,3%)
+- Admin: 1 (1,7%)
+
+Angka tersebut adalah persentase dari responden yang memenuhi kriteria masing-masing,
+bukan persentase dari total 120 anggota. Pengelompokan jabatan merupakan penyederhanaan
+untuk visualisasi dan perlu disetujui pengurus sebelum dijadikan angka resmi.
+
+F. HAL YANG HARUS DIGANTI SEBELUM DIUMUMKAN KE PUBLIK
+----------------------------------------------------
+1. Ganti foto-foto contoh dengan dokumentasi kegiatan MSC.
+2. Periksa kembali deskripsi profil, visi, misi, alamat, kontak, dan tautan media sosial.
+3. Periksa semua artikel dan lesson learned. Materi contoh bukan kejadian resmi MSC.
+4. Tambahkan data direktori anggota hanya setelah mendapat persetujuan publikasi.
+5. Tambahkan file PDF asli ke folder assets, lalu masukkan tautannya pada daftar materi.
+6. Pastikan nomor WhatsApp dan kontak komunitas benar.
+7. Minta pengurus memvalidasi angka statistik dan kategori jabatan.
+
+G. BATASAN PENTING VERSI SEKARANG
+--------------------------------
+GitHub Pages adalah hosting website statis. Pada versi ini, dashboard admin dan
+formulir menggunakan localStorage. Artinya perubahan hanya tersimpan pada browser
+yang dipakai dan tidak otomatis muncul di browser pengunjung lain.
+
+Agar website menjadi sistem resmi:
+- Hubungkan formulir ke database seperti Supabase atau Firebase.
+- Gunakan login admin sungguhan.
+- Simpan data anggota dengan pembatasan akses.
+- Buat persetujuan publikasi dan kebijakan privasi.
+- Buat dashboard mengubah data di database, bukan localStorage.
+
+Saran: terbitkan dulu versi company profile sebagai website informasi publik.
+Jangan gunakan formulir demo untuk mengumpulkan data pribadi sampai backend siap.
